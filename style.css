@@ -19,4 +19,23 @@ header{gap:12px}.grid{gap:16px}.item{margin:16px 0}.toolbar,.item-actions,.link-
 .learning-panel .learning-tools{grid-template-columns:repeat(5,minmax(0,1fr));gap:16px}.learning-panel .learning-tool{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:10px;min-height:104px;padding:14px;background:rgba(var(--tool-rgb),.10);border-color:rgba(var(--tool-rgb),.30);color:var(--tool-ink);font-weight:600;transition:background .16s,border-color .16s,transform .16s}.learning-tool .tool-icon{font-size:24px;line-height:1}.learning-panel .learning-tool:hover,.learning-panel .learning-tool:focus-visible{background:rgba(var(--tool-rgb),.17);border-color:var(--tool-ink);color:var(--tool-ink)}.learning-panel .learning-tool:active{transform:translateY(1px);background:rgba(var(--tool-rgb),.22)}.learning-mode-heading{color:var(--tool-ink)}@media(max-width:1100px){.learning-panel .learning-tools{grid-template-columns:repeat(3,minmax(0,1fr))}}@media(max-width:600px){.learning-panel .learning-tools{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}}@media(max-width:360px){.learning-panel .learning-tools{grid-template-columns:1fr}}@media(prefers-reduced-motion:reduce){.learning-panel .learning-tool{transition:none}}
 
 /* Phase 4A: collapsed password recovery */
-.password-reset{margin-top:16px;border-top:1px solid var(--line);padding-top:8px}.password-reset summary{cursor:pointer;color:var(--accent);font-weight:600;padding:10px 0;min-height:44px}.password-reset summary:focus-visible{outline:2px solid var(--accent);outline-offset:3px}.password-reset-panel{padding:12px;border:1px solid var(--line);border-radius:12px;background:var(--bg)}.password-reset-panel p{margin:0 0 8px}.password-reset-panel input{display:block;width:100%}.password-reset-panel .toolbar{margin-top:12px;flex-wrap:wrap}.password-reset-panel button{min-height:44px}
+/* Phase 4A.2: scoped authentication layout */
+#modal.auth-dialog{width:min(440px,94vw);padding:28px;max-height:90vh;max-height:90dvh}
+#modal.auth-dialog #modalbody{gap:12px}
+#modal.auth-dialog h2{text-align:center;font-size:24px;line-height:1.25;margin-bottom:8px}
+#modal.auth-dialog #modalbody label{font-size:14px;font-weight:600;margin:2px 0 -5px}
+#modal.auth-dialog input{min-height:46px;font-size:16px;background:var(--bg);border-radius:10px}
+#modal.auth-dialog #modalbody button{width:100%;min-height:46px;align-self:stretch;font-weight:600}
+#modal.auth-dialog #modalbody button.primary:hover{color:white;filter:brightness(1.08)}
+#modal.auth-dialog .password-reset{margin:0;padding:0;border:0}
+#modal.auth-dialog .password-reset summary{display:flex;align-items:center;justify-content:center;gap:10px;min-height:44px;cursor:pointer;color:var(--accent);font-weight:600;font-size:14px;list-style:none}
+#modal.auth-dialog .password-reset summary::-webkit-details-marker{display:none}
+#modal.auth-dialog .password-reset summary::after{content:'';width:7px;height:7px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg);transition:transform .18s ease}
+#modal.auth-dialog .password-reset[open] summary::after{transform:rotate(225deg)}
+#modal.auth-dialog .password-reset-panel{display:flex;flex-direction:column;gap:12px;border-top:1px solid var(--line);padding:16px 0 8px;background:transparent}
+#modal.auth-dialog .password-reset-panel h3{font-size:17px}
+#modal.auth-dialog .password-reset-panel p{font-size:14px;line-height:1.5}
+#modal.auth-dialog #close{display:block;margin:16px auto 0;background:transparent;border:0;color:var(--muted);min-height:44px}
+#modal.auth-dialog :focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+@media(max-width:480px){#modal.auth-dialog{padding:20px}}
+@media(prefers-reduced-motion:reduce){#modal.auth-dialog .password-reset summary::after{transition:none}}
