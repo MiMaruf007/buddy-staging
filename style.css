@@ -39,3 +39,6 @@ header{gap:12px}.grid{gap:16px}.item{margin:16px 0}.toolbar,.item-actions,.link-
 #modal.auth-dialog :focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 @media(max-width:480px){#modal.auth-dialog{padding:20px}}
 @media(prefers-reduced-motion:reduce){#modal.auth-dialog .password-reset summary::after{transition:none}}
+
+/* Phase 4B: installation and non-blocking update controls */
+#pwa-install[hidden]{display:none!important}#pwa-install{color:var(--accent);font-weight:650;white-space:nowrap}.pwa-update{position:fixed;bottom:max(16px,env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);width:min(480px,calc(100% - 32px));z-index:5;background:var(--panel);color:var(--ink);border:1px solid var(--line);border-radius:14px;padding:14px;box-shadow:0 8px 32px #0003;display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:flex-end}.pwa-update div{flex-basis:100%;font-weight:600}.pwa-update button{min-height:44px}
