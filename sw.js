@@ -1,7 +1,7 @@
 'use strict';
 const ROOT = new URL(self.registration.scope);
 const PREFIX = 'buddy-pwa:' + ROOT.pathname + ':';
-const CACHE = PREFIX + '4c2';
+const CACHE = PREFIX + '4c4';
 const OFFLINE = new URL('offline.html', ROOT).href;
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(CACHE).then(cache => cache.add(new Request(OFFLINE, {cache:'reload'}))));

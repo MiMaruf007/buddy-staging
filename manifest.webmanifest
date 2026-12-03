@@ -2,7 +2,7 @@
   "id": "./",
   "name": "Buddy",
   "short_name": "Buddy",
-  "description": "Your knowledge. Your space.",
+  "description": "Your Knowledge. Your Space.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
